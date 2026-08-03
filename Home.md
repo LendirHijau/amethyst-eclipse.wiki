@@ -30,7 +30,7 @@
  
 Progression here isn't automatic. Nether access, enchanting, world border expansion, the path to the End — all of it stays locked until your party builds and completes what the GM asks for.
 
-For the rules:
+For the Gameplay / rule changes:
 - Keep Inventory is on, but death is still punishable using the new [Morale System](https://modrinth.com/datapack/morale-boost). Each death gives debuff to the whole server, less attack speed, less movement speed. You get morale back by surviving the night, or a house rule that GM will decide (GM will be given a /function command to add morale)
 - Classic natural regenerations from food are now gone, replaced by using [Campfire](https://modrinth.com/mod/healing-campfire) and healing items like [Bandages & Dressings](https://modrinth.com/datapack/bandages-n-dressings).
 - When night comes, everything becomes dark. Fully dark. Better bring your torches here. It is indeed [Truely Dark](https://modrinth.com/mod/true-darkness-by-tia).
@@ -38,6 +38,7 @@ For the rules:
 - Mending is removed, and anvil is buffed, [repairing doesn't increase Level cost](https://modrinth.com/mod/fixed-anvil-repair-cost).
 - Your offhand is now more useful, with the Existence of [Attribute Accessories](https://modrinth.com/datapack/attribute-accessories), player are given more reason to not just hold shield, torches, and blocks. (It adds new weapons also)
 - [Armor now has weight and will slow you down](https://modrinth.com/datapack/weighted-armor) based on the tier. Diamond and Netherite being the slowest yet gives more HP, and both Leather and gold gives no slow whatsoever.
+- Theres now [Season](https://modrinth.com/mod/serene-seasons), [Hydration and Temperature System](https://modrinth.com/mod/tough-as-nails). Crops now dependent on seasons.
 
 For the progression:
 - Armor and tools are now gatekeeped, only the GM / Admin can remove it by using the /datapack command. the datapack will be included with the modpack.
