@@ -7,7 +7,7 @@
 - [Alternate Current](https://modrinth.com/mod/r0v8vy1s) [1\.9\.0] by Space Walker
 - [Always Shield](https://modrinth.com/mod/f5J5N4a3) [1\.2\.1] by JustMili
 - [Amber](https://modrinth.com/mod/vjGZJDu5) [11\.1\.2\+26\.2] by iamkaf
-- [Amethyst Eclipse's Bandages 'n Dressings](https://modrinth.com/mod/nliy3qer) [1\.0a] by scelfuse, LendirHijau
+- [Amethyst Eclipse's Bandages 'n Dressings](https://modrinth.com/mod/nliy3qer) [1\.0a] by scelfuse, HexaTraxex
 - [Animatica Refabricated](https://modrinth.com/mod/xEyZuswh) [0\.6\.3\+26\.2] by FoundationGames, coredex\-source
 - [Anti\-Smooth](https://modrinth.com/mod/zlZC5n7T) [2\.0\.2] by BlueStaggo
 - [AppleSkin](https://modrinth.com/mod/EsAfCjCV) [3\.0\.10\+mc26\.2] by squeek502
@@ -129,7 +129,7 @@
 - [Mineral Chance](https://modrinth.com/mod/bu1hACOl) [3\.9] by Rick South
 - [Mod Menu](https://modrinth.com/mod/mOgUt4GM) [20\.0\.1] by Prospector, haykam821, gniftygnome, TerraformersMC
 - [Mooshroom Tweaks](https://modrinth.com/mod/B10lMHiA) [3\.6] by Rick South
-- [Morale Boost](https://modrinth.com/mod/QgzxvFY5) [1\.0b] by LendirHijau
+- [Morale Boost](https://modrinth.com/mod/QgzxvFY5) [1\.0b] by HexaTraxex
 - [More Chat History](https://modrinth.com/mod/8qkXwOnk) [2\.0\.0] by JackFred
 - [More Culling](https://modrinth.com/mod/51shyZVL) [1\.8\.0] by FX \- PR0CESS, 1Foxy2
 - [More Leaf Particles](https://modrinth.com/mod/HwWDzPBa) [2\.1\.1\+26\.2] by Fellter
@@ -220,7 +220,7 @@
 - [Villages Revamped](https://modrinth.com/mod/qtOzkQyw) [1\-v2\.9] by BrutusMaxi
 - [Voice Chat Interaction](https://modrinth.com/mod/qsSP2ZZ0) [1\.0\.8\+26\.2] by Max Henkel
 - [Waystones](https://modrinth.com/mod/LOpKHB2A) [26\.2\.0\.4] by BlayTheNinth
-- [Weighted Armor](https://modrinth.com/mod/ekn8MsPf) [1\.0a\-alter] by LendirHijau
+- [Weighted Armor](https://modrinth.com/mod/ekn8MsPf) [1\.0a\-alter] by HexaTraxex
 - [Wind Chimes Rebuild](https://modrinth.com/mod/WCrhl0ep) [1\.10\.1\-26\.2] by hibiii, NightEpiphany
 - [Wooden Bucket](https://modrinth.com/mod/xsNAEIke) [26\.2\-5\.1\.0\.0] by Cech12
 - [Wooden Shears](https://modrinth.com/mod/J3VVx8dO) [26\.2\-4\.1\.0\.0] by Cech12
