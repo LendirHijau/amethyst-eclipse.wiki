@@ -19,7 +19,7 @@
  
 | | |
 |---|---|
-| 📜 [How It Works](How-It-Works) | Morale, progression gating, and the rules that make this pack different from vanilla survival |
+| 📜 [How It Works](How-It-Works) | Morale, progression gating, and other rules that make this pack different from vanilla survival |
 | 🧩 [Mod & Datapack List](Mod-List) | Everything included in the pack and its current status |
 | 🎲 [For Gamemasters](Gamemaster-Guide) | Running sessions, gating content, and using the GM tools |
 | 🗺️ [Roadmap](Roadmap) | What's implemented, what's next, what's still just an idea |
@@ -29,16 +29,21 @@
 ## The Pitch
  
 Progression here isn't automatic. Nether access, enchanting, world border expansion, the path to the End — all of it stays locked until your party builds and completes what the GM asks for.
- 
-Your party shares a single **morale score**, running from 0 to 150 and starting at 100:
- 
-- Someone dies, it drops.
-- The party sleeps through the night, it climbs.
-- The GM can nudge it for good roleplay or a job well done.
-Stay above 100 and your party fights faster and moves quicker. Drop below 90 and you'll *feel* the difference in a fight.
- 
-Nights are darker here, too. **True Darkness** means a torch and a shrug won't cut it at midnight. Natural regeneration is off, so healing takes real food, real potions, real planning — not standing around waiting for hunger bars to refill you.
- 
+
+For the rules:
+- Keep Inventory is on, but death is still punishable using the new [Morale System](https://modrinth.com/datapack/morale-boost). Each death gives debuff to the whole server, less attack speed, less movement speed. You get morale back by surviving the night, or a house rule that GM will decide (GM will be given a /function command to add morale)
+- Classic natural regenerations from food are now gone, replaced by using [Campfire](https://modrinth.com/mod/healing-campfire) and healing items like [Bandages & Dressings](https://modrinth.com/datapack/bandages-n-dressings).
+- When night comes, everything becomes dark. Fully dark. Better bring your torches here. It is indeed [Truely Dark](https://modrinth.com/mod/true-darkness-by-tia).
+- Enchanting now isn't randomized thanks to [Enchancement](https://modrinth.com/mod/enchancement) Mod. You will now need to explore to find enchantment books for your enchanting table. As long as you have the enchantment books, you can keep enchanting with the enchantment infinitely.
+- Mending is removed, and anvil is buffed, [repairing doesn't increase Level cost](https://modrinth.com/mod/fixed-anvil-repair-cost).
+- Your offhand is now more useful, with the Existence of [Attribute Accessories](https://modrinth.com/datapack/attribute-accessories), player are given more reason to not just hold shield, torches, and blocks. (It adds new weapons also)
+- [Armor now has weight and will slow you down](https://modrinth.com/datapack/weighted-armor) based on the tier. Diamond and Netherite being the slowest yet gives more HP, and both Leather and gold gives no slow whatsoever.
+
+For the progression:
+- Armor and tools are now gatekeeped, only the GM / Admin can remove it by using the /datapack command. the datapack will be included with the modpack.
+- Eye of Ender crafting has been changed, needing a bonus Echo Shard on top of Blaze Powder and Ender Pearl.
+
+
 The end goal is still the Ender Dragon. Getting there just isn't a straight line anymore.
  
 ---
