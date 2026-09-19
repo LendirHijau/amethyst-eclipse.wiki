@@ -1,11 +1,11 @@
-## Version 1.0a - Beta 4
+## Version 1.0a - Beta 5
 
 - [Abridged](https://modrinth.com/mod/tb5O1ssC) [2\.0\.2] by Apollo
-- [Accurate Block Placement](https://modrinth.com/mod/kzwxhsjp) [1\.4\.5\+mc\-26\.1\-26\.2] by Clayborn, Flourick, KadTheHunter
+- [Accurate Block Placement](https://modrinth.com/mod/kzwxhsjp) [1\.4\.6\+mc\-26\.1\-26\.2] by Clayborn, Flourick, KadTheHunter
 - [AdoraBuild: Structures](https://modrinth.com/mod/rYlnn25U) [2\.11\.0\-fabric\-26\.2] by Vlad Hatylo, Kate Hatylo
 - [AdvancedLootInfo](https://modrinth.com/mod/PEPVViac) [1\.12\.1] by Yanny
 - [AlinLib](https://modrinth.com/mod/UU7VUYKE) [2\.1\.0\-rc\.6\.1\+mc26\.2] by Kel Cuprum
-- [Almanac](https://modrinth.com/mod/Gi02250Z) [1\.26\.7\.3] by frikinjay
+- [Almanac](https://modrinth.com/mod/Gi02250Z) [1\.26\.9\.1] by frikinjay
 - [Alternate Current](https://modrinth.com/mod/r0v8vy1s) [1\.9\.0] by Space Walker
 - [Alternative Authentication](https://modrinth.com/mod/iF6szt3y) [1\.3\.0\+26\.1] by GGSkyOne
 - [Always Shield](https://modrinth.com/mod/f5J5N4a3) [1\.2\.1] by JustMili
@@ -15,7 +15,7 @@
 - [Anti\-Smooth](https://modrinth.com/mod/zlZC5n7T) [2\.0\.4] by BlueStaggo
 - [AppleSkin](https://modrinth.com/mod/EsAfCjCV) [3\.0\.10\+mc26\.2] by squeek502
 - [Aquarius Libs](https://modrinth.com/mod/KkHnyaL6) [1\.2\.0] by aquariusplayz\!
-- [Architectury](https://modrinth.com/mod/lhGA9TYQ) [21\.0\.7] by shedaniel
+- [Architectury](https://modrinth.com/mod/lhGA9TYQ) [21\.1\.9] by shedaniel
 - [Armored Foes](https://modrinth.com/mod/ahTPKYtE) [26\.2\.0] by Fuzs
 - [Atmosfera](https://modrinth.com/mod/28G1xpgF) [2\.7\.2\+mc26\.2] by Haven King
 - [Attribute Accessories](https://modrinth.com/mod/MK4OK5ZY) [1\.3c] by HexaTraxex
@@ -25,9 +25,7 @@
 - [Axe Effective For Skulls](https://modrinth.com/mod/S7cHoMDR) [3\.12\+fabric\_quilt] by granny, Rhythmic, PurpurMC
 - [Axes Are Weapons](https://modrinth.com/mod/1jvt7RTc) [1\.10\.2] by Fourmisain
 - [BadOptimizations](https://modrinth.com/mod/g96Z4WVZ) [2\.4\.1] by Thosea
-- [Balm](https://modrinth.com/mod/MBAkmtvl) [26\.2\.0\.6] by BlayTheNinth
-- [Beautify](https://modrinth.com/mod/DhSSvaxs) [2\.0\.0\+26\.2] by Suel\_ki
-- [Better Archeology](https://modrinth.com/mod/zCh7omyG) [26\.2\-1\.3\.8] by Pandarix
+- [Balm](https://modrinth.com/mod/MBAkmtvl) [26\.2\.0\.8] by BlayTheNinth
 - [Better Biome Blend](https://modrinth.com/mod/Rs6c7WyL) [1\.4\.0] by FionaTheMortal
 - [Better Sniffers](https://modrinth.com/mod/CPzAGS06) [4\.5] by o\-Peepo
 - [Better Spawner Control](https://modrinth.com/mod/hmAeYRJT) [4\.8] by Rick South
@@ -47,6 +45,7 @@
 - [Cave Fog Stabilizer](https://modrinth.com/mod/ztUKf3vp) [1\.2\.2] by pajic
 - [Cave Spider Spawn](https://modrinth.com/mod/9IUlkb2K) [1\.2] by Rick South
 - [Chat Heads](https://modrinth.com/mod/Wb5oqrBJ) [1\.2\.8] by dzwdz, Fourmisain
+- [Chat autocomplete](https://modrinth.com/mod/V0T0Iud1) [1\.0\.0] by Dev1938473
 - [Chunky](https://modrinth.com/mod/fALzjamp) [1\.5\.3] by pop4959
 - [Cloth Config v26\.2](https://modrinth.com/mod/9s6osm5g) [26\.2\.155] by shedaniel
 - [Cloud Tweaks](https://modrinth.com/mod/3VF0kOsp) [0\.4\.0\+26\.2]
@@ -65,7 +64,7 @@
 - [Crate Delight](https://modrinth.com/mod/9rlXSyLg) [26\.07\.01\-26\.2\-fabric] by Axperty
 - [Cut Through](https://modrinth.com/mod/Dk6su9JN) [26\.2\.0] by Fuzs
 - [Cycle Paintings](https://modrinth.com/mod/c85whkNB) [4\.3] by Rick South
-- [Datapack Injector](https://modrinth.com/mod/9nFfpUyI) [1\.0\.0\+26\.2] by Max Henkel
+- [Datapack Injector](https://modrinth.com/mod/9nFfpUyI) [1\.1\.0\+26\.2] by Max Henkel
 - [Do a Barrel Roll](https://modrinth.com/mod/6FtRfnLg) [3\.8\.4] by enjarai
 - [Double Doors](https://modrinth.com/mod/JrvR9OHr) [7\.2] by Rick South
 - [Drippy Loading Screen](https://modrinth.com/mod/v3CYg2V9) [3\.1\.5] by Keksuccino
@@ -81,24 +80,25 @@
 - [Dungeons and Taverns Woodland Mansion Overhaul](https://modrinth.com/mod/3GfxWFCy) [2\.1] by Konci, MiziraGamez, NovaWostra
 - [Dungeons\+](https://modrinth.com/mod/nHORcEHd) [1\.12\.0] by technodono
 - [Dye More Wool And Carpet At Once](https://modrinth.com/mod/z9M75QAX) [5\.13\+fabric\_quilt] by granny, Rhythmic, PurpurMC
+- [E4MC Voice Bridge](https://modrinth.com/mod/nLkVETsG) [1\.0\.2] by Phoenix
 - [Easter's Delight](https://modrinth.com/mod/Eg1DyRej) [1\.3\.1] by PhantomWing
-- [Enchancement](https://modrinth.com/mod/6hN1V6wJ) [26\.2\-r3] by MoriyaShiine
+- [Enchancement](https://modrinth.com/mod/6hN1V6wJ) [26\.2\-r7] by MoriyaShiine
 - [Endercon](https://modrinth.com/mod/wr1BCv8H) [3\.2] by Walls
 - [Enhanced Darkness](https://modrinth.com/mod/e2GwlE4c) [1\.1\.0\+26\.2] by sivren
-- [Entity Model Features](https://modrinth.com/mod/4I1XuqiY) [3\.2\.6] by Traben
-- [Entity Texture Features](https://modrinth.com/mod/BVzZfTc1) [7\.1\.1] by Traben
+- [Entity Model Features](https://modrinth.com/mod/4I1XuqiY) [3\.3\.5] by Traben
+- [Entity Texture Features](https://modrinth.com/mod/BVzZfTc1) [7\.2\.1] by Traben
 - [EntityCulling](https://modrinth.com/mod/NNAgCjsB) [1\.10\.5] by tr7zw
 - [Ex Terrae Fabricare](https://modrinth.com/mod/hEz3emYh) [1\.0a\-beta2]
 - [Explosive Enhancement](https://modrinth.com/mod/OSQ8mw2r) [1\.4\.2\-26\.2] by Superkat32
 - [Extended Drawers](https://modrinth.com/mod/AhtxbnpG) [5\.1\.0\+mc\.26\.2] by MattiDragon
-- [Fabric API](https://modrinth.com/mod/P7dR8mSH) [0\.158\.0\+26\.2] by FabricMC
-- [Fabric Language Kotlin](https://modrinth.com/mod/Ha28R6CL) [1\.13\.13\+kotlin\.2\.4\.10] by FabricMC
+- [Fabric API](https://modrinth.com/mod/P7dR8mSH) [0\.160\.0\+26\.2] by FabricMC
+- [Fabric Language Kotlin](https://modrinth.com/mod/Ha28R6CL) [1\.14\.1\+kotlin\.2\.4\.20] by FabricMC
 - [FallDropBackport](https://modrinth.com/mod/uigvLKK4) [1\.3\.4\-26\.2\-Fabric]
 - [Falling Leaves](https://modrinth.com/mod/WhbRG4iK) [2\.0\.7] by Fourmisain, BrekiTomasson, RandomMcSomethin
 - [FancyMenu](https://modrinth.com/mod/Wq5SjeWM) [3\.9\.10] by Keksuccino
-- [Farmer's Delight](https://modrinth.com/mod/7vxePowz) [26\.2\-3\.6\.17\+refabricated] by MehVahdJukaar, ChrysanthCow, cassiancc
+- [Farmer's Delight](https://modrinth.com/mod/7vxePowz) [26\.2\-3\.6\.22\+refabricated] by MehVahdJukaar, ChrysanthCow, cassiancc
 - [Fast IP Ping](https://modrinth.com/mod/9mtu0sUO) [1\.0\.11] by Fallen\_Breath
-- [Fast Noise](https://modrinth.com/mod/OnlVIpq5) [1\.0\.40\+26\.2] by ZenXArch
+- [Fast Noise](https://modrinth.com/mod/OnlVIpq5) [1\.1\.0\-beta\.6\+26\.2] by ZenXArch
 - [Female Gender Mod](https://modrinth.com/mod/bcOsQHnC) [5\.0\.0\-Beta\.4\+26\.2] by WildfireRomeo, celeste, pupnewfster
 - [FerriteCore](https://modrinth.com/mod/uXXizFIs) [9\.0\.0] by malte0811
 - [Fixed Anvil Repair Cost](https://modrinth.com/mod/jmLyNFBG) [3\.5] by Rick South
@@ -106,10 +106,9 @@
 - [Friends&Foes](https://modrinth.com/mod/POQ2i9zu) [4\.0\.27] by Faboslav
 - [Friends&Foes \- Beekeeper Hut](https://modrinth.com/mod/Kt4RVKEd) [3\.0\.3] by Faboslav
 - [Friends&Foes \- Flowery Mooblooms](https://modrinth.com/mod/ECOSu6pa) [3\.0\.3] by Faboslav
-- [Fzzy Config](https://modrinth.com/mod/hYykXjDp) [0\.7\.6\+26\.2] by fzzyhmstrs
+- [Fzzy Config](https://modrinth.com/mod/hYykXjDp) [0\.7\.7\+26\.2] by fzzyhmstrs
 - [GUI Clock](https://modrinth.com/mod/g1yXisD2) [4\.7] by Rick South
 - [GUI Compass](https://modrinth.com/mod/ZORMkttv) [4\.9] by Rick South
-- [GUI Scaler](https://modrinth.com/mod/fM4mOw7u) [1\.5\.1] by Netleak
 - [Geophilic](https://modrinth.com/mod/hl5OLM95) [3\.6] by bebebea\_loste
 - [GlitchCore](https://modrinth.com/mod/s3dmwKy5) [26\.2\.0\.0\.0] by Adubbz
 - [Grabby Mobs](https://modrinth.com/mod/O6Sh7btX) [1\.7] by Rick South
@@ -118,31 +117,34 @@
 - [Hang Glider](https://modrinth.com/mod/uHWrqYcS) [26\.2\.0] by gr8pefish, Fuzs
 - [Healing Campfire](https://modrinth.com/mod/kOuPUitF) [6\.3] by Rick South
 - [Hearthian mod template](https://modrinth.com/mod/PcP9wRDH) [0\.0\.1\-26\.2] by HearthianDev
+- [HexHopper](https://modrinth.com/mod/HUp39YU9) [1\.0\.0\+mc26\.2] by TAPM
 - [Hopo Better Ruined Portal](https://modrinth.com/mod/hIpLSyga) [1\.5\.1] by Hoponopono
 - [Hopo Better Underwater Ruins](https://modrinth.com/mod/BuWCQzqf) [1\.2\.8] by Hoponopono
 - [Husk Spawn](https://modrinth.com/mod/pfNveXQV) [3\.6] by Rick South
 - [Iceberg](https://modrinth.com/mod/5faXoLqX) [1\.4\.2\.1] by Grend
-- [Illager Invasion](https://modrinth.com/mod/jSV9w0J5) [26\.2\.0] by Dricky, Safro, Zeckemith, Fuzs
 - [Illuminated](https://modrinth.com/mod/y1Yc8XYq) [1\.2\.0\+26\.2] by Akarys, LambdAurora
-- [ImmediatelyFast](https://modrinth.com/mod/5ZwdcRci) [1\.16\.3\+26\.2] by RK\_01
+- [ImmediatelyFast](https://modrinth.com/mod/5ZwdcRci) [1\.16\.4\+26\.2] by RK\_01
+- [Immersive Melodies](https://modrinth.com/mod/TaSmHw8V) [0\.8\.0\+26\.2] by Luke100000
+- [Imprint](https://modrinth.com/mod/vej1VqC3) [1\.4] by tastytrash
 - [Inventory Management](https://modrinth.com/mod/F7wXag4i) [2\.0\.1\+26\.2] by Roundaround
+- [It Takes a Pillage Continuation](https://modrinth.com/mod/QOJOg1gE) [1\.0\.12] by izofar, Faboslav
 - [JEIWorldGen](https://modrinth.com/mod/YYrsrQ6q) [1\.4\.4] by LarsenR
 - [Jade](https://modrinth.com/mod/nvQzSEkH) [26\.2\.11\+fabric] by Snownee
 - [JamLib](https://modrinth.com/mod/IYY9Siz8) [2\.3\.1\+26\.2\.x] by Jamalam
-- [Ji AFK Cinematic](https://modrinth.com/mod/NYveE6yC) [2\.3\.0] by jiory\_
-- [Keep Inventory Nerf](https://modrinth.com/mod/a6rtVGWU) [1\.1\.3] by uhmbyee / Mariany Pinkston
+- [Ji AFK Cinematic](https://modrinth.com/mod/NYveE6yC) [2\.3\.1] by jiory\_
+- [Keep Inventory Nerf](https://modrinth.com/mod/a6rtVGWU) [1\.1\.4] by uhmbyee / Mariany Pinkston
 - [Kitchen Projectiles](https://modrinth.com/mod/BYmvNgRP) [1\.0\.13\+mc26\.2] by ThePotatoArchivist
 - [Konkrete](https://modrinth.com/mod/J81TRJWm) [1\.11\.1] by Keksuccino
 - [Ksyxis](https://modrinth.com/mod/2ecVyZ49) [1\.4\.3] by VidTu
-- [LambDynamicLights](https://modrinth.com/mod/yBW8D80W) [4\.12\.3\+26\.2] by LambdAurora
+- [LambDynamicLights](https://modrinth.com/mod/yBW8D80W) [4\.12\.4\+26\.2] by LambdAurora
 - [Language Reload](https://modrinth.com/mod/uLbm7CG6) [1\.7\.7\+26\.2] by Jerozgen
 - [Legendary Tooltips](https://modrinth.com/mod/atHH8NyV) [1\.6\.2\.1] by Grend
-- [LetMeDespawn](https://modrinth.com/mod/vE2FN5qn) [1\.26\.7\.3] by frikinjay
+- [LetMeDespawn](https://modrinth.com/mod/vE2FN5qn) [1\.26\.9\.1] by frikinjay
 - [LibJF](https://modrinth.com/mod/WKwQAwke) [26\.2\.2] by JFronny
 - [Lithium](https://modrinth.com/mod/gvQqBUqZ) [0\.25\.3\+mc26\.2] by JellySquid, 2No2Name
-- [Lithostitched](https://modrinth.com/mod/XaDC71GB) [1\.8\.0\+beta3] by Apollo
+- [Lithostitched](https://modrinth.com/mod/XaDC71GB) [1\.8\.0\+beta6] by Apollo
 - [Lootr](https://modrinth.com/mod/EltpO5cN) [1\.24\.39\.121] by Noobanidus
-- [MRU](https://modrinth.com/mod/SNVQ2c0g) [1\.0\.33\+26\.2] by cassiancc, IMB11
+- [MRU](https://modrinth.com/mod/SNVQ2c0g) [1\.0\.40\+26\.2] by cassiancc, IMB11
 - [MaxHealthFix](https://modrinth.com/mod/mH8wdmqr) [26\.2\.0\.1] by Darkhax
 - [MedievalGlass](https://modrinth.com/mod/XQ9bnGB5) [1\.1\.3] by elwood612
 - [Melody](https://modrinth.com/mod/CVT4pFB2) [1\.0\.17] by Keksuccino
@@ -150,9 +152,10 @@
 - [MidnightLib](https://modrinth.com/mod/codAaoxh) [1\.9\.3] by Motschen
 - [Millager](https://modrinth.com/mod/DFGcsxUu) [0\.7\.7] by lzyzl6
 - [Mineral Chance](https://modrinth.com/mod/bu1hACOl) [3\.9] by Rick South
-- [Mod Menu](https://modrinth.com/mod/mOgUt4GM) [20\.0\.1] by Prospector, haykam821, gniftygnome, TerraformersMC
+- [Mod Menu](https://modrinth.com/mod/mOgUt4GM) [20\.0\.2] by Prospector, haykam821, gniftygnome, TerraformersMC
 - [Mooshroom Tweaks](https://modrinth.com/mod/B10lMHiA) [3\.6] by Rick South
 - [Morale Boost](https://modrinth.com/mod/QgzxvFY5) [1\.0b] by LendirHijau
+- [More Armor Trims](https://modrinth.com/mod/FGNYBAJ6) [1\.5\.3\-26\.2] by Masik16u
 - [More Chat History](https://modrinth.com/mod/8qkXwOnk) [2\.0\.0] by JackFred
 - [More Culling](https://modrinth.com/mod/51shyZVL) [1\.8\.1] by FX \- PR0CESS, 1Foxy2
 - [Mouse Tweaks](https://modrinth.com/mod/aC3cM3Vq) [2\.31] by Ivan Molodetskikh \(YaLTeR\)
@@ -160,6 +163,7 @@
 - [Naturally Charged Creepers](https://modrinth.com/mod/j5LquiGA) [3\.6] by Rick South
 - [Naturally Trimmed](https://modrinth.com/mod/hHVaPgFK) [3\.5\.0] by majo24
 - [NetherPortalFix](https://modrinth.com/mod/nPZr02ET) [26\.2\.0\.1] by BlayTheNinth
+- [No Chat Reports](https://modrinth.com/mod/qQyHxfxd) [26\.2\-v2\.20\.2] by Aizistral
 - [No Hostiles Around Campfire](https://modrinth.com/mod/EJqeyaVz) [7\.5] by Rick South
 - [No Natural Regeneration](https://modrinth.com/mod/PL4ZvvrN) [1\.0\.0] by Konhaiii
 - [Not Enough Crashes](https://modrinth.com/mod/yM94ont6) [4\.4\.9\+26\.2] by Fudge, Runemoro
@@ -170,7 +174,7 @@
 - [One Step Dyed Shulker Boxes](https://modrinth.com/mod/cNHq7t9M) [4\.12\+fabric\_quilt] by granny, Rhythmic, PurpurMC
 - [Ouch\!](https://modrinth.com/mod/nbxqFJCy) [1\.9\.0\+26\.2] by Patbox
 - [Overflowing Bars](https://modrinth.com/mod/XD7XOrAF) [26\.2\.0] by Fuzs
-- [Packed Packs](https://modrinth.com/mod/8Pq6Exn2) [2\.2\.4\+26\.2] by fishstiz
+- [Packed Packs](https://modrinth.com/mod/8Pq6Exn2) [2\.2\.5\+26\.2] by fishstiz
 - [Packet Fixer](https://modrinth.com/mod/c7m1mi73) [3\.3\.6] by TonimatasDEV
 - [Paginated Advancements](https://modrinth.com/mod/pJogNFap) [2\.8\.0\+26\.2] by DaFuqs
 - [Particle Effects](https://modrinth.com/mod/PLAGcSFJ) [1\.5\.0\+26\.2\+fabric] by LopyMine, KlashRaick
@@ -180,13 +184,13 @@
 - [Pickaxe Effective For Light Source Blocks](https://modrinth.com/mod/ERLjKg7g) [3\.12\+fabric\_quilt] by granny, Rhythmic, PurpurMC
 - [Placeholder API](https://modrinth.com/mod/eXts2L7r) [3\.1\.0\-beta\.1\+26\.2] by Patbox
 - [Player Animation Library](https://modrinth.com/mod/ha1mEyJS) [1\.2\.6\+mc\.26\.2] by Zigy, dima\_dencep
-- [Polymer](https://modrinth.com/mod/xGdtZczs) [0\.17\.4\+26\.2] by Patbox
+- [Polymer](https://modrinth.com/mod/xGdtZczs) [0\.17\.5\+26\.2] by Patbox
 - [Polysit](https://modrinth.com/mod/G9eJHDO2) [0\.9\.11\+mc\.26\.2] by Ampflower
 - [Portfolio](https://modrinth.com/mod/2k6aLirX) [26\.x\-1\.6\.0\-fabric] by Coder: SheddmerSTK, Artist: Yapettoshen
 - [PrickleMC](https://modrinth.com/mod/aaRl8GiW) [26\.2\.0\.3] by Darkhax
 - [Pufferfish's Biome Dither](https://modrinth.com/mod/xlybdB0E) [1\.0\.0] by Pufferfish
-- [Punchy](https://modrinth.com/mod/8aoMKplv) [2\.7d] by Punchy
-- [Puzzles Lib](https://modrinth.com/mod/QAGBst4M) [26\.2\.3] by Fuzs
+- [Punchy](https://modrinth.com/mod/8aoMKplv) [2\.8] by Punchy
+- [Puzzles Lib](https://modrinth.com/mod/QAGBst4M) [26\.2\.4] by Fuzs
 - [Raised](https://modrinth.com/mod/nCQRBEiR) [5\.1\.2] by yurisuika
 - [Re\-Dye Concrete Powder](https://modrinth.com/mod/DUoieMnq) [4\.14\+fabric\_quilt] by granny, Rhythmic, PurpurMC
 - [Re\-Dye Terracotta](https://modrinth.com/mod/lANiwxxT) [4\.13\+fabric\_quilt] by granny, Rhythmic, PurpurMC
@@ -194,11 +198,11 @@
 - [Reese's Sodium Options](https://modrinth.com/mod/Bh37bMuy) [2\.2\.0\+mc26\.2] by FlashyReese
 - [Remove Mending](https://modrinth.com/mod/imR8I7dT) [2\.12\+fabric\_quilt] by granny, Rhythmic, PurpurMC
 - [Resource Pack Options](https://modrinth.com/mod/TiF5QWZY) [26\.2\.2] by JFronny
-- [Resourceful Lib](https://modrinth.com/mod/G1hIVOrD) [5\.0\.3] by ThatGravyBoat, Epic\_Oreo
+- [Resourceful Lib](https://modrinth.com/mod/G1hIVOrD) [5\.0\.4] by ThatGravyBoat, Epic\_Oreo
 - [Resourcefulconfig](https://modrinth.com/mod/M1953qlQ) [5\.0\.0] by ThatGravyBoat
-- [Resourcify](https://modrinth.com/mod/RLzHAoZe) [1\.8\.5] by DeDiamondPro
+- [Resourcify](https://modrinth.com/mod/RLzHAoZe) [1\.8\.6] by DeDiamondPro
 - [Right Click Harvest](https://modrinth.com/mod/Cnejf5xM) [4\.6\.2\+26\.2\.x] by Jamalam
-- [Room For Two](https://modrinth.com/mod/YZlvzIFq) [0\.2\.0] by Sir\_Cow
+- [Room For Two](https://modrinth.com/mod/YZlvzIFq) [0\.3\.0] by Sir\_Cow
 - [Rose Bush](https://modrinth.com/mod/WpCaRM4Y) [1\.4] by Aeroshide
 - [Rotten Flesh To Leather](https://modrinth.com/mod/AUoV4JGx) [10\.0\.0] by Tia
 - [Roughly Enough Items](https://modrinth.com/mod/nfn13YXA) [26\.2\.820] by shedaniel
@@ -210,40 +214,43 @@
 - [Scribble](https://modrinth.com/mod/yXAvIk0x) [2\.1\.0\-beta1] by chrrrs
 - [Sea Life](https://modrinth.com/mod/2RxBOoXP) [26\.2\.0] by Joshiejack, Fuzs
 - [Searchables](https://modrinth.com/mod/fuuu3xnx) [1\.0\.1] by Jaredlll08
-- [SereneSeasons](https://modrinth.com/mod/e0bNACJD) [26\.1\.2\.0\.4] by Adubbz, Forstride
+- [SereneSeasons](https://modrinth.com/mod/e0bNACJD) [26\.1\.2\.0\.5] by Adubbz, Forstride
 - [Shogi](https://modrinth.com/mod/bi4iCmsw) [26\.2\.0\.5] by BlayTheNinth
-- [Shoulder Surfing Reloaded](https://modrinth.com/mod/kepjj2sy) [5\.0\.10] by Exopandora
+- [Shoulder Surfing Reloaded](https://modrinth.com/mod/kepjj2sy) [5\.0\.11] by Exopandora
 - [Shulker Box Tooltip](https://modrinth.com/mod/2M01OLQq) [5\.4\.0\+26\.2] by MisterPeModder
 - [Silk Touch\-able Budding Amethyst](https://modrinth.com/mod/7P6tQJuB) [4\.12\+fabric\_quilt] by granny, Rhythmic, PurpurMC
 - [Simple Atlas](https://modrinth.com/mod/X7V504X8) [1\.2\.0] by RubberToe
-- [Simple Voice Chat](https://modrinth.com/mod/9eGKb6K1) [2\.6\.22\+26\.2] by Max Henkel
-- [Sincerelyuq's Overhaul](https://modrinth.com/mod/wwktw5m8) [Beta\.V1\.0] by Sincerelyuq, Hikitals
-- [SkinRestorer](https://modrinth.com/mod/ghrZDhGW) [2\.10\.0\+26\.1\-fabric] by Lionarius
-- [SkinShuffle](https://modrinth.com/mod/3s19I5jr) [2\.12\.0] by IMB11 \(mineblock11\), enjarai
+- [Simple Voice Chat](https://modrinth.com/mod/9eGKb6K1) [2\.6\.23\+26\.2] by Max Henkel
+- [Sincerelyuq's Overhaul](https://modrinth.com/mod/wwktw5m8) [2\.1\.0] by Sincerelyuq, Hikitals
+- [SkinRestorer](https://modrinth.com/mod/ghrZDhGW) [2\.11\.0\+26\.1\-fabric] by Lionarius
+- [SkinShuffle](https://modrinth.com/mod/3s19I5jr) [2\.13\.0] by IMB11 \(mineblock11\), enjarai
 - [Sodium](https://modrinth.com/mod/AANobbMI) [0\.9\.0\+mc26\.2] by JellySquid \(jellysquid3\)
 - [Sodium Extra](https://modrinth.com/mod/PtjYWJkn) [0\.9\.0\+mc26\.2] by FlashyReese
 - [Sodium Shadowy Path Blocks](https://modrinth.com/mod/EIa1eiMm) [7\.0\.0] by Rynnavinx
 - [Spanish Delight Refabricated](https://modrinth.com/mod/E2LV3K2B) [26\.2\-1\.0\.11] by macuguita
-- [SparseStructures](https://modrinth.com/mod/qwvI41y9) [3\.1\.4] by MaxenceDC
 - [Spiders Produce Webs](https://modrinth.com/mod/NoznOJXq) [3\.7] by Rick South
+- [Spyglass Improvements](https://modrinth.com/mod/Z6ykjRlM) [1\.5\.14] by juancarloscp52 \(Im\_JC\)
 - [Stack Refill](https://modrinth.com/mod/mQWkB9ON) [5\.0] by Rick South
 - [Status Effect Bars](https://modrinth.com/mod/x02cBj9Y) [1\.0\.12] by A5b84
 - [Stoneworks](https://modrinth.com/mod/FzyTKtVF) [26\.2\.0] by Fuzs
 - [Storage Delight](https://modrinth.com/mod/LTTvOp5L) [26\.07\.01\-26\.2\-fabric] by Axperty
-- [StrawberryLib](https://modrinth.com/mod/9Ya7Yyre) [26\.2\-r2] by MoriyaShiine
+- [StrawberryLib](https://modrinth.com/mod/9Ya7Yyre) [26\.2\-r5] by MoriyaShiine
 - [Stray Spawn](https://modrinth.com/mod/2lg2mCPe) [3\.7] by Rick South
-- [StreamsReflowing](https://modrinth.com/mod/oLS8HdJ1) [2\.12\.8] by nicejohn
+- [StreamsReflowing](https://modrinth.com/mod/oLS8HdJ1) [2\.13\.5] by nicejohn
 - [Structory](https://modrinth.com/mod/aKCwCJlY) [1\.3\.17] by Stardust Labs
 - [Structory: Towers](https://modrinth.com/mod/j3FONRYr) [1\.0\.17] by Stardust Labs
 - [Structure Layout Optimizer](https://modrinth.com/mod/ayPU0OHc) [1\.1\.4\+26\.1\-fabric] by TelepathicGrunt
+- [Structurify](https://modrinth.com/mod/yz7AM2zx) [2\.0\.36] by Faboslav
 - [Subtle Effects](https://modrinth.com/mod/4q8UOK1d) [1\.14\.3] by MincraftEinstein
-- [Swinging Lanterns](https://modrinth.com/mod/3IOcW74j) [26\.2\-1\.5\.2] by Rilith
-- [Tectonic](https://modrinth.com/mod/lWDHr9jE) [3\.0\.26] by Apollo
+- [Swinging Lanterns](https://modrinth.com/mod/3IOcW74j) [26\.2\-2\.0\.0] by Rilith
+- [Tectonic](https://modrinth.com/mod/lWDHr9jE) [3\.0\.28] by Apollo
 - [TerraBlender](https://modrinth.com/mod/kkmrDlKT) [26\.2\.0\.0\.2] by Adubbz
 - [Terralith](https://modrinth.com/mod/8oi3bsk5) [2\.6\.4] by Starmute, catter1, Apollo, TheKingWhale
 - [The Ancient Towns](https://modrinth.com/mod/unlSRCag) [1\.2\.1] by Shinnyx
+- [Tool Trims Mod](https://modrinth.com/mod/GqdixiwC) [2\.0\.10\+tt3\.0\.x\+mc26\.2] by ThePotatoArchivist, JoeFly
 - [ToughAsNails](https://modrinth.com/mod/ge1sOdFH) [21\.11\.0\.8] by Adubbz, Forstride
 - [Transparent Blocks In Enchant Area](https://modrinth.com/mod/NhxPgV4c) [5\.7\+fabric\_quilt] by granny, Rhythmic, PurpurMC
+- [Tree Harvester](https://modrinth.com/mod/abooMhox) [9\.4] by Rick South
 - [Ube's Delight](https://modrinth.com/mod/PYjpoAys) [0\.4\.14] by ChefMooon
 - [Undead Riders](https://modrinth.com/mod/JVLPDceE) [1\.2\.2] by SwordfishBE
 - [UniLib](https://modrinth.com/mod/nT86WUER) [1\.2\.1] by CDAGaming
@@ -254,16 +261,16 @@
 - [Villager Names](https://modrinth.com/mod/gqRXDo8B) [8\.6] by Rick South
 - [Villages Revamped](https://modrinth.com/mod/qtOzkQyw) [1\-v2\.9] by BrutusMaxi
 - [Voice Chat Interaction](https://modrinth.com/mod/qsSP2ZZ0) [1\.0\.8\+26\.2] by Max Henkel
-- [Waystones](https://modrinth.com/mod/LOpKHB2A) [26\.2\.0\.9] by BlayTheNinth
-- [Weighted Armor](https://modrinth.com/mod/ekn8MsPf) [1\.0a] by LendirHijau
-- [Wet sand](https://modrinth.com/mod/aCchvKq6) [beta\-0\.0\.2\-26\.2] by HearthianDev
+- [Waystones](https://modrinth.com/mod/LOpKHB2A) [26\.2\.0\.12] by BlayTheNinth
+- [Weighted Armor](https://modrinth.com/mod/ekn8MsPf) [1\.0a\-alter] by LendirHijau
 - [Wind Chimes Rebuild](https://modrinth.com/mod/WCrhl0ep) [1\.10\.1\-26\.2] by hibiii, NightEpiphany
+- [Windows Priority Boost](https://modrinth.com/mod/7ZoK90Xo) [1\.0\.0] by arcane
 - [Wooden Shears](https://modrinth.com/mod/J3VVx8dO) [26\.2\-4\.1\.0\.0] by Cech12
-- [World Alive](https://modrinth.com/mod/YFkuYUFq) [1\.2\.0] by pigcart
+- [World Alive](https://modrinth.com/mod/YFkuYUFq) [1\.2\.1] by pigcart
 - [YOSBR](https://modrinth.com/mod/WwbubTsV) [0\.1\.2] by shedaniel
 - [YetAnotherConfigLib](https://modrinth.com/mod/1eAoo2KR) [3\.9\.6\+26\.2\-fabric] by isXander
 - [Yori3o's Grappling Hooks](https://modrinth.com/mod/t1p8V2nl) [5\.1\.0] by Yori3o
-- [Zoomify](https://modrinth.com/mod/w7ThoJFB) [2\.16\.1\+26\.2] by isXander
+- [ZConfig](https://modrinth.com/mod/4qmvXRB9) [1\.0\.0\+26\.x] by ZenXArch
 - [dangerous](https://modrinth.com/mod/nsri5wVW) [1\.5\.1] by WarDanger
 - [e4mc](https://modrinth.com/mod/qANg5Jrr) [6\.2\.1\+modern] by skyevg
 - [root project 'Prism'](https://modrinth.com/mod/1OE8wbN0) [1\.1\.2] by Grend
