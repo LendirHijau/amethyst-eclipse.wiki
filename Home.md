@@ -19,7 +19,7 @@
  
 | | |
 |---|---|
-| 📜 [How It Works](How-It-Works) | Morale, progression gating, and other rules that make this pack different from vanilla survival |
+| 📜 [Index](Index) | Morale, progression gating, and other rules that make this pack different from vanilla survival |
 | 🧩 [Mod & Datapack List](Mod-List) | Everything included in the pack and its current status |
 | 🎲 [For Gamemasters](Gamemaster-Guide) | Running sessions, gating content, and using the GM tools |
 | 🗺️ [Roadmap](Roadmap) | What's implemented, what's next, what's still just an idea |
