@@ -1,4 +1,4 @@
-# ⚠️ EARLY ALPHA
+# ⚠️ EARLY BETA
 *Not every feature mentioned in this wiki is in the pack yet.*
  
 ---
