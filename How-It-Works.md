@@ -1,6 +1,8 @@
 # Overall Gameplay
-## 1. Morale System
-There is a shared team score (from 0 to 150). It starts at 100.
+## 1. [Morale System](Morale-Documentation)
+
+A team-based morale scoring system to punish bad grouping
+The team score from 0 to 150). It starts at 100.
 
 Player dies → -5
 Player sleeps → +1 per person
